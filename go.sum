@@ -1133,6 +1133,8 @@ github.com/google/pprof v0.0.0-20260402051712-545e8a4df936 h1:EwtI+Al+DeppwYX2oX
 github.com/google/pprof v0.0.0-20260402051712-545e8a4df936/go.mod h1:MxpfABSjhmINe3F1It9d+8exIHFvUqtLIRCdOGNXqiI=
 github.com/google/pprof v0.0.0-20261207092506-5fc685c84086 h1:/TMHBw5BY5bamucwagl3SB8jhi9AVZ1OG18bHLyLoY0=
 github.com/google/pprof v0.0.0-20261207092506-5fc685c84086/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
+github.com/google/pprof v0.0.0-20261211224611-a146631e369a h1:706RKqs4Z57b82IJyiPmZLhIQqPIp8ZxR1lWGkuolg4=
+github.com/google/pprof v0.0.0-20261211224611-a146631e369a/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/google/renameio v0.1.0/go.mod h1:KWCgfxg9yswjAJkECMjeO8J8rahYeXnNhOm40UhjYkI=
 github.com/google/s2a-go v0.1.9 h1:LGD7gtMgezd8a/Xak7mEWL0PjoTQFvpRudN895yqKW0=
 github.com/google/s2a-go v0.1.9/go.mod h1:YA0Ei2ZQL3acow2O62kdp9UlnvMmU7kA6Eutn0dXayM=
@@ -1356,6 +1358,8 @@ github.com/onsi/ginkgo/v2 v2.35.0 h1:bXLYavpuf1yqS7jK8p2ifQ7D9eN8N0DjQhgD24QPNcE
 github.com/onsi/ginkgo/v2 v2.35.0/go.mod h1:+aXOY+vzZ5mu2iI2HpTZUPmM//oQfsNFX6gU9kNcA44=
 github.com/onsi/ginkgo/v2 v2.36.0 h1:l8YMuxq4X1Pm4ePlMPUJEtctUbTiy+nsmqhAXMGDulY=
 github.com/onsi/ginkgo/v2 v2.36.0/go.mod h1:kkLpw3y0uKVZHejGixkC77HvXTQt25F6RaUIKHQym4I=
+github.com/onsi/ginkgo/v2 v2.38.0 h1:kKIXBVu8Leer+emS1ibLtG1oF3Pk4fRRwOpcoBy1vPc=
+github.com/onsi/ginkgo/v2 v2.38.0/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
 github.com/onsi/gomega v1.39.1 h1:1IJLAad4zjPn2PsnhH70V4DKRFlrCzGBNrNaru+Vf28=
 github.com/onsi/gomega v1.39.1/go.mod h1:hL6yVALoTOxeWudERyfppUcZXjMwIMLnuSfruD2lcfg=
 github.com/onsi/gomega v1.40.0 h1:Vtol0e1MghCD2ZVIilPDIg44XSL9l2QAn8ZNaljWcJc=
@@ -2253,6 +2257,8 @@ golang.org/x/tools v0.52.0 h1:ryxg4U63oaUYk7uOLTF37n43f4qgtGvqV4Ioit1BaEs=
 golang.org/x/tools v0.52.0/go.mod h1:ItcP5UNaVGG+Yc4eIYmaFLNJ4soEopkx5Y2d4lcEurs=
 golang.org/x/tools v0.53.0 h1:T3bIVp3zjHG9/aEiFk6BXxFh5/Vcbk7JA5hRq1cG8IU=
 golang.org/x/tools v0.53.0/go.mod h1:vg+Vrb7y5mTTtxZLTdbTK8G745wcaLcsCtgCWgQONCI=
+golang.org/x/tools v0.54.0 h1:tT+OZzQ57B3lzu8qJEP7Wuw9EENlPGHJp/r5wQk2JYY=
+golang.org/x/tools v0.54.0/go.mod h1:yM00D0osYal/XCryfZXls84vNTsvWhi1iUF433evBo8=
 golang.org/x/xerrors v0.0.0-20190717185122-a985d3407aa7/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
 golang.org/x/xerrors v0.0.0-20191011141410-1b5146add898/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
 golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
